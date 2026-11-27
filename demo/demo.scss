@@ -1,0 +1,53 @@
+:root {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  background: #f4f1ea;
+  color: #1a1a1a;
+}
+
+main {
+  max-width: 36rem;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  margin: 2rem 0;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid #d8d3c7;
+  background: #fbf9f4;
+}
+
+h2 {
+  margin: 0 0 0.8rem;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+button,
+input {
+  font: inherit;
+  padding: 0.35rem 0.7rem;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  padding: 0.3rem 0;
+  &.done label {
+    text-decoration: line-through;
+    opacity: 0.5;
+  }
+}
+
+.muted {
+  color: #8a8478;
+}

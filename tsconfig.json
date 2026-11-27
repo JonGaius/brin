@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "brin",
+    "paths": {
+      "brin": ["./src/index.ts"],
+      "brin/jsx-runtime": ["./src/jsx-runtime.ts"],
+      "brin/jsx-dev-runtime": ["./src/jsx-dev-runtime.ts"]
+    },
+    "types": ["node", "vite/client"]
+  },
+  "include": ["src", "test", "demo"]
+}

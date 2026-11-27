@@ -1,0 +1,33 @@
+{
+  "name": "brin",
+  "version": "0.1.0",
+  "description": "A tiny reactive UI framework: fine-grained signals and JSX straight to the real DOM. No virtual DOM, no dependencies, ~850 lines.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jonathan Gaius Kambire",
+  "repository": { "type": "git", "url": "git+https://github.com/JonGaius/brin.git" },
+  "homepage": "https://github.com/JonGaius/brin#readme",
+  "keywords": ["signals", "reactive", "jsx", "framework", "ui", "fine-grained", "no-virtual-dom", "zero-dependency"],
+  "files": ["dist"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./jsx-runtime": { "types": "./dist/jsx-runtime.d.ts", "import": "./dist/jsx-runtime.js" },
+    "./jsx-dev-runtime": { "types": "./dist/jsx-dev-runtime.d.ts", "import": "./dist/jsx-dev-runtime.js" }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite demo",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
